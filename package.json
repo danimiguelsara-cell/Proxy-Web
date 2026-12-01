@@ -1,0 +1,21 @@
+{
+  "name": "proxyweb",
+  "version": "1.0.0",
+  "description": "Proxy Web de estudo",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "dependencies": {
+    "axios": "^1.21.1",
+    "axios-cookiejar-support": "^5.0.5",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "http-proxy-middleware": "^4.2.2",
+    "tough-cookie": "^4.1.4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
